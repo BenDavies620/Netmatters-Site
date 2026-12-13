@@ -35,7 +35,7 @@
         content: "";
         position: absolute;
         inset: 0;
-        background: rgba(0, 0, 0, 0.5);
+        background: rgba(0, 0, 0, 0.6);
         z-index: 1;
     }
 
@@ -61,15 +61,11 @@
     }
 
     .btn {
-        display: inline-block;
-        padding: 5px 20px;
+        @include btn-base(5px 20px, 1.25rem, 50px);
         margin: 31.008px 0px 18px;
         border: 2px solid $web-purple;
-        border-radius: 3px;
         background-color: $web-purple;
-        font-size: 1.25rem;
         transition: all .2s ease;
-        line-height: 50px;
         &:hover {
             background-color: darken($web-purple, 10%);
             border-color: darken($web-purple, 10%);    
@@ -158,7 +154,7 @@
         }
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 992px) {
         &::before {
             background: linear-gradient(270deg, transparent 25%, #000);
         }

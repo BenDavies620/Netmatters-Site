@@ -236,3 +236,7 @@
 .cookie-app.is-hidden {
     display: none;
 }
+
+body.cookie-modal-open {
+    overflow: hidden;
+}
