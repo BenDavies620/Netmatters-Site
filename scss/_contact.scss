@@ -75,6 +75,10 @@
         grid-template-columns: minmax(0, 1fr);
         gap: 30px;
 
+        @media (max-width: 767px) {
+            padding: 0 15px;
+        }
+
         @media (min-width: 992px) {
             grid-template-columns: repeat(3, minmax(0, 1fr));
         }

@@ -119,8 +119,12 @@ window.addEventListener('scroll', () => {
 const acceptButton = document.querySelector('.accept-btn');
 const cookieApp = document.querySelector('.cookie-app');
 
-acceptButton.addEventListener('click', () =>{
+acceptButton.addEventListener('click', (event) => {
+    event.preventDefault();
+
     cookieApp.classList.add('is-hidden');
+    document.body.classList.remove('cookie-modal-open');
+
     localStorage.setItem('cookiesAccepted', 'true');
 });
 
@@ -128,6 +132,7 @@ const savedConsent = localStorage.getItem('cookiesAccepted');
 
 if (savedConsent !== 'true') {
     cookieApp.classList.remove('is-hidden');
+    document.body.classList.add('cookie-modal-open');
 }
 
 //==============================
